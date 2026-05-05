@@ -1,17 +1,17 @@
-# Envnt Engineering Library
+# 📚 Envnt Engineering Library
 
 This vault is the official internal engineering knowledge base of Envnt.
 
 It is used by developers, seniors, tech leads, and AI coding agents as a single source of truth for engineering knowledge, standards, and reusable practices.
 
-## Purpose
+## 🎯 Purpose
 
 - Store reusable engineering knowledge in one place.
 - Keep our standards consistent across teams and projects.
 - Help new members onboard faster.
 - Give AI coding agents reliable context before they generate or change code.
 
-## Main Sections
+## 🗺️ Main Sections
 
 ### Start Here
 - [[01-How-To-Use-This-Library]]
@@ -25,12 +25,16 @@ It is used by developers, seniors, tech leads, and AI coding agents as a single 
 - [[AI-Coding-Rules]]
 
 ### Other Sections
-- Engineering Standards
-- Architecture
-- Stack (Backend .NET, Frontend Angular, Database, DevOps)
-- Learning Paths
+- [[Engineering-Standards-Map|Engineering Standards]]
+- [[Architecture-Map|Architecture]]
+- Stack
+	- [[Backend-DotNet-Map|Backend .NET]]
+	- [[Frontend-Angular-Map|Frontend Angular]]
+	- [[Database-Map|Database]]
+	- [[DevOps-Map|DevOps]]
+- [[Learning-Paths-Map|Learning Paths]]
 
-## Audience
+## 👥 Audience
 
 This library is for:
 
