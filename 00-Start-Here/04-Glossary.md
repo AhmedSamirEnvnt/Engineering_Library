@@ -18,3 +18,9 @@ A starter list of terms used across the engineering library.
 | Superpowers          | A set of skills and workflows that extend AI coding agents like Claude Code.                        |
 | Prompt               | A written instruction sent to an AI model to obtain a specific result.                              |
 | Learning Path        | A guided sequence of topics designed to build skill in a specific area.                             |
+
+## Related
+
+- [[00-Library-Map]]
+- [[03-Contribution-Rules]]
+- [[4.0 - AI-Vibe-Coding-Map|AI-Vibe-Coding-Map]]
