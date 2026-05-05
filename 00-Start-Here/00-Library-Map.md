@@ -25,14 +25,14 @@ It is used by developers, seniors, tech leads, and AI coding agents as a single 
 - [[4.5 - AI-Coding-Rules|AI-Coding-Rules]]
 
 ### Other Sections
-- [[Engineering-Standards-Map|Engineering Standards]]
+- [[1.0 - Engineering-Standards-Map|Engineering Standards]]
 - [[2.0 - Architecture-Map|Architecture]]
 - Stack
 	- [[3.1.0 - Backend-DotNet-Map|Backend .NET]]
 	- [[3.4.0 - Frontend-Angular-Map|Frontend Angular]]
 	- [[3.2.0 - Database-Map|Database]]
 	- [[3.3.0 - DevOps-Map|DevOps]]
-- [[Learning-Paths-Map|Learning Paths]]
+- [[5.0 - Learning-Paths-Map|Learning Paths]]
 
 ## 👥 Audience
 
