@@ -23,7 +23,7 @@ This page explains how everyone at Envnt should use the engineering library.
 ## For AI Coding Agents
 
 - AI agents like Claude Code must read this library before generating or changing code.
-- Agents should follow the [[AI-Coding-Rules]] and the relevant stack notes.
+- Agents should follow the [[4.5 - AI-Coding-Rules|AI-Coding-Rules]] and the relevant stack notes.
 - Agents must not invent new standards. They must follow what is written here.
 
 ## Recommended Usage Flow

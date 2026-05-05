@@ -20,9 +20,9 @@ It is used by developers, seniors, tech leads, and AI coding agents as a single 
 - [[04-Glossary]]
 
 ### AI Vibe Coding
-- [[AI-Vibe-Coding-Map]]
-- [[What-Is-Vibe-Coding]]
-- [[AI-Coding-Rules]]
+- [[4.0 - AI-Vibe-Coding-Map|AI-Vibe-Coding-Map]]
+- [[4.6 - What-Is-Vibe-Coding|What-Is-Vibe-Coding]]
+- [[4.5 - AI-Coding-Rules|AI-Coding-Rules]]
 
 ### Other Sections
 - [[Engineering-Standards-Map|Engineering Standards]]

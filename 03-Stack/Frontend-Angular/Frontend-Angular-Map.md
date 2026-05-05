@@ -8,10 +8,10 @@ _No notes yet. The team will add notes on project layout, state management, comp
 
 ## 🧭 AI-Assisted Workflows
 
-- [[AI-Frontend-Workflow]] — generate an Angular frontend with Claude Code + Magic Patterns MCP + Spec Kit (demo/mock data).
+- [[4.3.1 - AI-Frontend-Workflow|AI-Frontend-Workflow]] — generate an Angular frontend with Claude Code + Magic Patterns MCP + Spec Kit (demo/mock data).
 
 ## 🔗 Related
 
 - [[00-Library-Map]]
 - [[Architecture-Map]]
-- [[AI-Vibe-Coding-Map]]
+- [[4.0 - AI-Vibe-Coding-Map|AI-Vibe-Coding-Map]]

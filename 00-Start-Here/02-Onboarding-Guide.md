@@ -14,7 +14,7 @@ This guide helps new team members start faster at Envnt.
 2. Read the Engineering Standards section.
 3. Read the Architecture section.
 4. Read the Stack folder based on your role.
-5. Read the AI Vibe Coding rules: [[AI-Coding-Rules]].
+5. Read the AI Vibe Coding rules: [[4.5 - AI-Coding-Rules|AI-Coding-Rules]].
 6. Follow the Learning Paths section.
 
 ## Role-Based Paths
@@ -26,7 +26,7 @@ This guide helps new team members start faster at Envnt.
 3. Stack → Backend-DotNet
 4. Stack → Database
 5. Stack → DevOps (basics)
-6. AI Vibe Coding → [[AI-Coding-Rules]]
+6. AI Vibe Coding → [[4.5 - AI-Coding-Rules|AI-Coding-Rules]]
 
 ### Frontend Developer
 
@@ -34,7 +34,7 @@ This guide helps new team members start faster at Envnt.
 2. Architecture
 3. Stack → Frontend-Angular
 4. Stack → DevOps (basics)
-5. AI Vibe Coding → [[AI-Coding-Rules]]
+5. AI Vibe Coding → [[4.5 - AI-Coding-Rules|AI-Coding-Rules]]
 
 ### Fullstack Developer
 
@@ -44,13 +44,13 @@ This guide helps new team members start faster at Envnt.
 4. Stack → Frontend-Angular
 5. Stack → Database
 6. Stack → DevOps
-7. AI Vibe Coding → [[AI-Coding-Rules]]
+7. AI Vibe Coding → [[4.5 - AI-Coding-Rules|AI-Coding-Rules]]
 
 ### AI-Assisted Developer
 
 1. [[00-Library-Map]]
-2. [[AI-Vibe-Coding-Map]]
-3. [[What-Is-Vibe-Coding]]
-4. [[AI-Coding-Rules]]
+2. [[4.0 - AI-Vibe-Coding-Map|AI-Vibe-Coding-Map]]
+3. [[4.6 - What-Is-Vibe-Coding|What-Is-Vibe-Coding]]
+4. [[4.5 - AI-Coding-Rules|AI-Coding-Rules]]
 5. The stack folders relevant to your work
 6. Engineering Standards and Architecture
