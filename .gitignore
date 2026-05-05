@@ -1,0 +1,22 @@
+# Obsidian local/workspace state — keep core config (themes, plugins) committed
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/appearance.json
+.obsidian/graph.json
+
+# Trash
+.trash/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Backups
+*.bak
+*.tmp
