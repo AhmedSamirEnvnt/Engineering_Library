@@ -26,12 +26,12 @@ It is used by developers, seniors, tech leads, and AI coding agents as a single 
 
 ### Other Sections
 - [[Engineering-Standards-Map|Engineering Standards]]
-- [[Architecture-Map|Architecture]]
+- [[2.0 - Architecture-Map|Architecture]]
 - Stack
-	- [[Backend-DotNet-Map|Backend .NET]]
-	- [[Frontend-Angular-Map|Frontend Angular]]
-	- [[Database-Map|Database]]
-	- [[DevOps-Map|DevOps]]
+	- [[3.1.0 - Backend-DotNet-Map|Backend .NET]]
+	- [[3.4.0 - Frontend-Angular-Map|Frontend Angular]]
+	- [[3.2.0 - Database-Map|Database]]
+	- [[3.3.0 - DevOps-Map|DevOps]]
 - [[Learning-Paths-Map|Learning Paths]]
 
 ## 👥 Audience
