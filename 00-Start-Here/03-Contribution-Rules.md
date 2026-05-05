@@ -39,4 +39,5 @@ Each note should answer the following questions:
 
 - [[00-Library-Map]]
 - [[01-How-To-Use-This-Library]]
-- [[1.0 - Engineering-Standards-Map|Engineering-Standards-Map]]
+- [[02-Onboarding-Guide]]
+- [[04-Glossary]]

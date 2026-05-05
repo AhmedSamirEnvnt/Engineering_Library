@@ -22,5 +22,6 @@ A starter list of terms used across the engineering library.
 ## Related
 
 - [[00-Library-Map]]
+- [[01-How-To-Use-This-Library]]
+- [[02-Onboarding-Guide]]
 - [[03-Contribution-Rules]]
-- [[4.0 - AI-Vibe-Coding-Map|AI-Vibe-Coding-Map]]
